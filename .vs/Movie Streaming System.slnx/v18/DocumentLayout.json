@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\watchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\watchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|c:\\users\\alham\\downloads\\swaiq solution\\movie streaming system\\movie streaming system\\migrations\\20260517115431_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9DA5138-C581-49FE-A354-3CE6EC38A443}|Movie Streaming System\\Movie Streaming System.csproj|solutionrelative:movie streaming system\\migrations\\20260517115431_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Watchlist.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Watchlist.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\Watchlist.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Watchlist.cs",
+              "RelativeToolTip": "Movie Streaming System\\Watchlist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:30:00.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Movie Streaming System\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:31:12.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Program.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\Program.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Program.cs",
+              "RelativeToolTip": "Movie Streaming System\\Program.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAgwFMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:22:13.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\User.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\User.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\User.cs",
+              "RelativeToolTip": "Movie Streaming System\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:29:29.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Review.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\Review.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Review.cs",
+              "RelativeToolTip": "Movie Streaming System\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:30:41.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Movie.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\Movie.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Movie.cs",
+              "RelativeToolTip": "Movie Streaming System\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:28:47.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Category.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\Category.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Category.cs",
+              "RelativeToolTip": "Movie Streaming System\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:28:04.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260517115431_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Migrations\\20260517115431_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Movie Streaming System\\Migrations\\20260517115431_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alham\\Downloads\\swaiq solution\\Movie Streaming System\\Movie Streaming System\\Migrations\\20260517115431_InitialCreate.cs",
+              "RelativeToolTip": "Movie Streaming System\\Migrations\\20260517115431_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:54:32.165Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
