@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Movie Streaming System\Movie Streaming System\Movie Streaming System.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Movie Streaming System">
+      <HintPath>..\..\Movie Streaming System\Movie Streaming System\bin\Debug\net8.0\Movie Streaming System.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

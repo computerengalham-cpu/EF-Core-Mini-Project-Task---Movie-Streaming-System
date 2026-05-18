@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Movie Streaming System/Movie Streaming System/Movie Streaming System.csproj" />
+  <Project Path="cinma/cinma.csproj" />
+</Solution>
